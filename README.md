@@ -598,4 +598,3 @@ Instead of relying on assumptions, organizations can use this system to make int
 - Digital Twin Architecture
 - Industry-Oriented Decision Support
 - Scalable Service Optimization Platform
-````
