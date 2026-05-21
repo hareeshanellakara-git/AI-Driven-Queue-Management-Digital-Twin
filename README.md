@@ -267,7 +267,7 @@ The system is adaptable for:
 
 Queue simulation with configurable parameters and operational analytics.
 
-![Simulation Mode](./screenshots/simulation_mode.jpeg)
+![Simulation Mode](screenshots/simulation_mode.jpeg)
 
 ---
 
@@ -275,7 +275,7 @@ Queue simulation with configurable parameters and operational analytics.
 
 Real-time queue monitoring with live operational tracking.
 
-![Live Mode](./screenshots/live_mode.jpeg)
+![Live Mode](screenshots/live_mode.jpeg)
 
 ---
 
@@ -283,7 +283,7 @@ Real-time queue monitoring with live operational tracking.
 
 Customer token generation and live wait-time estimation.
 
-![QR Check-In](./screenshots/qr_checkin.png)
+![QR Check-In](screenshots/qr_checkin.png)
 
 ---
 
@@ -291,7 +291,7 @@ Customer token generation and live wait-time estimation.
 
 Real-time queue health and overload detection.
 
-![Queue Stability](./screenshots/live_queue_status.jpeg)
+![Queue Stability](screenshots/live_queue_status.jpeg)
 
 ---
 
@@ -299,7 +299,7 @@ Real-time queue health and overload detection.
 
 Revenue, cost, utilization, and profitability analysis.
 
-![Operational Analytics](./screenshots/operational_impact.jpeg)
+![Operational Analytics](screenshots/operational_impact.jpeg)
 
 ---
 
@@ -307,7 +307,7 @@ Revenue, cost, utilization, and profitability analysis.
 
 AI-based counter optimization and decision support.
 
-![Optimization Engine](./screenshots/optimization.jpeg)
+![Optimization Engine](screenshots/optimization.jpeg)
 
 ---
 
