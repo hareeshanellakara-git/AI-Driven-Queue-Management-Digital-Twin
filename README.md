@@ -1,5 +1,9 @@
 ````markdown id="gx75zd"
-# 🚦 AI-Driven Queue Management Digital Twin for Service Optimization
+
+
+# 🚦 AI-DRIVEN QUEUE MANAGEMENT DIGITAL TWIN FOR SERVICE OPTIMIZATION
+
+
 
 An AI-powered Queue Management Digital Twin designed to simulate, monitor, predict, and optimize real-world service environments such as restaurants, banks, hospitals, and ticket counters.
 
@@ -263,7 +267,7 @@ The system is adaptable for:
 
 Queue simulation with configurable parameters and operational analytics.
 
-![Simulation Mode](screenshots/simulation_mode.jpeg)
+![Simulation Mode](./screenshots/simulation_mode.jpeg)
 
 ---
 
@@ -271,7 +275,7 @@ Queue simulation with configurable parameters and operational analytics.
 
 Real-time queue monitoring with live operational tracking.
 
-![Live Mode](screenshots/live_mode.jpeg)
+![Live Mode](./screenshots/live_mode.jpeg)
 
 ---
 
@@ -279,7 +283,7 @@ Real-time queue monitoring with live operational tracking.
 
 Customer token generation and live wait-time estimation.
 
-![QR Check-In](screenshots/qr_checkin.png)
+![QR Check-In](./screenshots/qr_checkin.png)
 
 ---
 
@@ -287,7 +291,7 @@ Customer token generation and live wait-time estimation.
 
 Real-time queue health and overload detection.
 
-![Queue Stability](screenshots/live_queue_status.jpeg)
+![Queue Stability](./screenshots/live_queue_status.jpeg)
 
 ---
 
@@ -295,7 +299,7 @@ Real-time queue health and overload detection.
 
 Revenue, cost, utilization, and profitability analysis.
 
-![Operational Analytics](screenshots/operational_impact.jpeg)
+![Operational Analytics](./screenshots/operational_impact.jpeg)
 
 ---
 
@@ -303,7 +307,7 @@ Revenue, cost, utilization, and profitability analysis.
 
 AI-based counter optimization and decision support.
 
-![Optimization Engine](screenshots/optimization.jpeg)
+![Optimization Engine](./screenshots/optimization.jpeg)
 
 ---
 
@@ -356,9 +360,7 @@ Handles live customer queue operations.
 
 Queue entries are stored dynamically using:
 
-```python
-queue_data.csv
-```
+`queue_data.csv`
 
 ---
 
@@ -370,9 +372,8 @@ This layer predicts waiting time using machine learning.
 
 Model Used:
 
-```python
-RandomForestRegressor
-```
+`RandomForestRegressor`
+
 
 ### Why Random Forest?
 
@@ -521,7 +522,7 @@ python -m streamlit run app.py
 
 # 📁 Project Structure
 
-```text
+```
 QUEUE_DIGITAL_TWIN/
 │
 ├── ai_models/
